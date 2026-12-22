@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 462" role="img">
+<title>B200 local Top-16 reduction and paired small-output results</title>
+<rect width="1080" height="462" fill="#fafcff"/><g font-family="system-ui, sans-serif">
+<text x="32" y="40" font-size="25" font-weight="700" fill="#142f4a" text-anchor="start">Small-output MoE reduction  /  CUDA Graph</text>
+<text x="32" y="69" font-size="16" font-weight="400" fill="#536983" text-anchor="start">Original vLLM 0.35.0 time divided by candidate time. Five process pairs per case. Higher is better.</text>
+<text x="32" y="113" font-size="18" font-weight="650" fill="#142f4a" text-anchor="start">B200  ·  FP16, one token, K = 16</text>
+<text x="32" y="138" font-size="14" font-weight="400" fill="#536983" text-anchor="start">Equal weight for hidden sizes 2304 and 4096</text>
+<text x="675" y="113" font-size="18" font-weight="650" fill="#142f4a" text-anchor="start">Common decode grid</text>
+<text x="675" y="138" font-size="14" font-weight="400" fill="#536983" text-anchor="start">672 shapes, including native fallbacks</text>
+<path d="M80 328.8H608" stroke="#536983" stroke-dasharray="5 4"/>
+<text x="69" y="333.8" font-size="13" font-weight="400" fill="#536983" text-anchor="end">1.0×</text>
+<path d="M80 276.8H608" stroke="#d4dde7" stroke-dasharray="5 4"/>
+<text x="69" y="281.8" font-size="13" font-weight="400" fill="#536983" text-anchor="end">1.1×</text>
+<path d="M80 224.8H608" stroke="#d4dde7" stroke-dasharray="5 4"/>
+<text x="69" y="229.8" font-size="13" font-weight="400" fill="#536983" text-anchor="end">1.2×</text>
+<path d="M80 172.8H608" stroke="#d4dde7" stroke-dasharray="5 4"/>
+<text x="69" y="177.8" font-size="13" font-weight="400" fill="#536983" text-anchor="end">1.3×</text>
+<text x="80" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">0</text>
+<text x="146" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">2</text>
+<text x="212" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">4</text>
+<text x="278" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">6</text>
+<text x="344" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">8</text>
+<text x="410" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">10</text>
+<text x="476" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">12</text>
+<text x="542" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">14</text>
+<text x="608" y="377" font-size="13" font-weight="400" fill="#536983" text-anchor="middle">16</text>
+<text x="344" y="403" font-size="15" font-weight="400" fill="#142f4a" text-anchor="middle">Valid expert slots on this GPU</text>
+<polyline points="80,198.73 113,201.47 146,203.58 179,203.50 212,208.69 245,207.85 278,208.89 311,211.64 344,211.48 377,217.73 410,216.98 443,218.03 476,220.51 509,219.19 542,220.80 575,223.70 608,223.17" fill="none" stroke="#1661ad" stroke-width="3"/>
+<circle cx="80" cy="198.73" r="3.6" fill="#1661ad"><title>0 local, 1.2501x</title></circle>
+<circle cx="113" cy="201.47" r="3.6" fill="#1661ad"><title>1 local, 1.2449x</title></circle>
+<circle cx="146" cy="203.58" r="3.6" fill="#1661ad"><title>2 local, 1.2408x</title></circle>
+<circle cx="179" cy="203.50" r="3.6" fill="#1661ad"><title>3 local, 1.2410x</title></circle>
+<circle cx="212" cy="208.69" r="3.6" fill="#1661ad"><title>4 local, 1.2310x</title></circle>
+<circle cx="245" cy="207.85" r="3.6" fill="#1661ad"><title>5 local, 1.2326x</title></circle>
+<circle cx="278" cy="208.89" r="3.6" fill="#1661ad"><title>6 local, 1.2306x</title></circle>
+<circle cx="311" cy="211.64" r="3.6" fill="#1661ad"><title>7 local, 1.2253x</title></circle>
+<circle cx="344" cy="211.48" r="3.6" fill="#1661ad"><title>8 local, 1.2256x</title></circle>
+<circle cx="377" cy="217.73" r="3.6" fill="#1661ad"><title>9 local, 1.2136x</title></circle>
+<circle cx="410" cy="216.98" r="3.6" fill="#1661ad"><title>10 local, 1.2150x</title></circle>
+<circle cx="443" cy="218.03" r="3.6" fill="#1661ad"><title>11 local, 1.2130x</title></circle>
+<circle cx="476" cy="220.51" r="3.6" fill="#1661ad"><title>12 local, 1.2082x</title></circle>
+<circle cx="509" cy="219.19" r="3.6" fill="#1661ad"><title>13 local, 1.2108x</title></circle>
+<circle cx="542" cy="220.80" r="3.6" fill="#1661ad"><title>14 local, 1.2077x</title></circle>
+<circle cx="575" cy="223.70" r="3.6" fill="#1661ad"><title>15 local, 1.2021x</title></circle>
+<circle cx="608" cy="223.17" r="3.6" fill="#1661ad"><title>16 local, 1.2031x</title></circle>
+<text x="173" y="438" font-size="16" font-weight="650" fill="#1661ad" text-anchor="start">Final specialization</text>
+<polyline points="80,338.16 113,337.58 146,327.44 179,323.01 212,320.13 245,313.79 278,310.05 311,308.52 344,299.71 377,300.42 410,297.92 443,294.42 476,293.02 509,286.85 542,286.99 575,286.83 608,280.42" fill="none" stroke="#a44a22" stroke-width="3"/>
+<circle cx="80" cy="338.16" r="3.6" fill="#a44a22"><title>0 local, 0.9820x</title></circle>
+<circle cx="113" cy="337.58" r="3.6" fill="#a44a22"><title>1 local, 0.9831x</title></circle>
+<circle cx="146" cy="327.44" r="3.6" fill="#a44a22"><title>2 local, 1.0026x</title></circle>
+<circle cx="179" cy="323.01" r="3.6" fill="#a44a22"><title>3 local, 1.0111x</title></circle>
+<circle cx="212" cy="320.13" r="3.6" fill="#a44a22"><title>4 local, 1.0167x</title></circle>
+<circle cx="245" cy="313.79" r="3.6" fill="#a44a22"><title>5 local, 1.0289x</title></circle>
+<circle cx="278" cy="310.05" r="3.6" fill="#a44a22"><title>6 local, 1.0361x</title></circle>
+<circle cx="311" cy="308.52" r="3.6" fill="#a44a22"><title>7 local, 1.0390x</title></circle>
+<circle cx="344" cy="299.71" r="3.6" fill="#a44a22"><title>8 local, 1.0559x</title></circle>
+<circle cx="377" cy="300.42" r="3.6" fill="#a44a22"><title>9 local, 1.0546x</title></circle>
+<circle cx="410" cy="297.92" r="3.6" fill="#a44a22"><title>10 local, 1.0594x</title></circle>
+<circle cx="443" cy="294.42" r="3.6" fill="#a44a22"><title>11 local, 1.0661x</title></circle>
+<circle cx="476" cy="293.02" r="3.6" fill="#a44a22"><title>12 local, 1.0688x</title></circle>
+<circle cx="509" cy="286.85" r="3.6" fill="#a44a22"><title>13 local, 1.0807x</title></circle>
+<circle cx="542" cy="286.99" r="3.6" fill="#a44a22"><title>14 local, 1.0804x</title></circle>
+<circle cx="575" cy="286.83" r="3.6" fill="#a44a22"><title>15 local, 1.0807x</title></circle>
+<circle cx="608" cy="280.42" r="3.6" fill="#a44a22"><title>16 local, 1.0930x</title></circle>
+<text x="383" y="438" font-size="16" font-weight="650" fill="#a44a22" text-anchor="start">Prototype</text>
+<text x="675" y="181" font-size="14" font-weight="400" fill="#142f4a" text-anchor="start">H100   Plain</text>
+<rect x="779" y="167" width="114.9" height="17" rx="2" fill="#86afd7"/>
+<text x="1040" y="181" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.235×</text>
+<text x="675" y="215" font-size="14" font-weight="400" fill="#142f4a" text-anchor="start">H100   EP</text>
+<rect x="779" y="201" width="166.8" height="17" rx="2" fill="#86afd7"/>
+<text x="1040" y="215" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.340×</text>
+<text x="675" y="249" font-size="14" font-weight="600" fill="#142f4a" text-anchor="start">H100   All</text>
+<rect x="779" y="235" width="140.3" height="17" rx="2" fill="#1661ad"/>
+<text x="1040" y="249" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.286×</text>
+<text x="675" y="303" font-size="14" font-weight="400" fill="#142f4a" text-anchor="start">B200   Plain</text>
+<rect x="779" y="289" width="132.7" height="17" rx="2" fill="#86afd7"/>
+<text x="1040" y="303" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.271×</text>
+<text x="675" y="337" font-size="14" font-weight="400" fill="#142f4a" text-anchor="start">B200   EP</text>
+<rect x="779" y="323" width="44.9" height="17" rx="2" fill="#86afd7"/>
+<text x="1040" y="337" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.092×</text>
+<text x="675" y="371" font-size="14" font-weight="600" fill="#142f4a" text-anchor="start">B200   All</text>
+<rect x="779" y="357" width="87.0" height="17" rx="2" fill="#1661ad"/>
+<text x="1040" y="371" font-size="15" font-weight="600" fill="#142f4a" text-anchor="end">1.178×</text>
+<text x="675" y="417" font-size="14" font-weight="400" fill="#536983" text-anchor="start">Operator only. Model requests include routing,</text>
+<text x="675" y="438" font-size="14" font-weight="400" fill="#536983" text-anchor="start">expert GEMM, communication and scheduling.</text>
+</g></svg>

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 778" role="img">
+<title>Qwen3-30B-A3B-FP8 on two H100s. Matched request pairs and isolated reduction timings</title>
+<rect width="1100" height="778" fill="#fafcff"/><g font-family="system-ui, sans-serif">
+<text x="34" y="41" font-size="25" font-weight="700" fill="#152f49" text-anchor="start">Does faster expert reduction reach the request?</text>
+<text x="34" y="68" font-size="15" font-weight="400" fill="#52677c" text-anchor="start">Qwen3-30B-A3B-FP8   /   2 × H100   /   Five paired processes per batch   /   Same-backend comparison to unmodified vLLM</text>
+<text x="34" y="111" font-size="14" font-weight="600" fill="#52677c" text-anchor="start">Path</text>
+<text x="224" y="111" font-size="14" font-weight="600" fill="#52677c" text-anchor="middle">Batch</text>
+<text x="311" y="111" font-size="14" font-weight="600" fill="#52677c" text-anchor="middle">Calls¹</text>
+<text x="397" y="111" font-size="14" font-weight="600" fill="#b35528" text-anchor="start">Slower</text>
+<text x="655" y="111" font-size="14" font-weight="600" fill="#152f49" text-anchor="middle">Wall time saved</text>
+<text x="913" y="111" font-size="14" font-weight="600" fill="#1464a2" text-anchor="end">Faster</text>
+<text x="1056" y="111" font-size="14" font-weight="600" fill="#52677c" text-anchor="end">Median</text>
+<path d="M397.0 122V562" stroke="#d6dee7"/>
+<text x="397.0" y="583" font-size="13" font-weight="400" fill="#52677c" text-anchor="middle">-2%</text>
+<path d="M526.0 122V562" stroke="#d6dee7"/>
+<text x="526.0" y="583" font-size="13" font-weight="400" fill="#52677c" text-anchor="middle">-1%</text>
+<path d="M655.0 122V562" stroke="#738698"/>
+<text x="655.0" y="583" font-size="13" font-weight="400" fill="#52677c" text-anchor="middle">0%</text>
+<path d="M784.0 122V562" stroke="#d6dee7"/>
+<text x="784.0" y="583" font-size="13" font-weight="400" fill="#52677c" text-anchor="middle">1%</text>
+<path d="M913.0 122V562" stroke="#d6dee7"/>
+<text x="913.0" y="583" font-size="13" font-weight="400" fill="#52677c" text-anchor="middle">2%</text>
+<text x="34" y="143" font-size="15" font-weight="650" fill="#516887" text-anchor="start">EP · auto · graph</text>
+<text x="34" y="164" font-size="13" font-weight="400" fill="#52677c" text-anchor="start">32 output tokens</text>
+<text x="224" y="143" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">1</text>
+<text x="311" y="143" font-size="15" font-weight="600" fill="#516887" text-anchor="middle">0</text>
+<path d="M608.4 138H703.77" stroke="#516887" stroke-width="1.5"/>
+<text x="1056" y="143" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.09%</text>
+<circle cx="617.63" cy="138" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 1, -0.290%</title></circle>
+<circle cx="642.79" cy="138" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 2, -0.095%</title></circle>
+<circle cx="608.4" cy="138" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 3, -0.361%</title></circle>
+<circle cx="654.49" cy="138" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 4, -0.004%</title></circle>
+<circle cx="703.77" cy="138" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 5, +0.378%</title></circle>
+<circle cx="642.79" cy="138" r="5" fill="#516887"/>
+<text x="224" y="175" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">2</text>
+<text x="311" y="175" font-size="15" font-weight="600" fill="#516887" text-anchor="middle">–</text>
+<path d="M582.17 170H770.43" stroke="#516887" stroke-width="1.5"/>
+<text x="1056" y="175" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.22%</text>
+<circle cx="582.17" cy="170" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 1, -0.565%</title></circle>
+<circle cx="598.15" cy="170" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 2, -0.441%</title></circle>
+<circle cx="628.7" cy="170" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 3, -0.204%</title></circle>
+<circle cx="626.19" cy="170" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 4, -0.223%</title></circle>
+<circle cx="770.43" cy="170" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 5, +0.895%</title></circle>
+<circle cx="626.19" cy="170" r="5" fill="#516887"/>
+<text x="224" y="207" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">4</text>
+<text x="311" y="207" font-size="15" font-weight="600" fill="#516887" text-anchor="middle">–</text>
+<path d="M611.6 202H684.26" stroke="#516887" stroke-width="1.5"/>
+<text x="1056" y="207" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.01%</text>
+<circle cx="655.98" cy="202" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 1, +0.008%</title></circle>
+<circle cx="684.26" cy="202" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 2, +0.227%</title></circle>
+<circle cx="611.6" cy="202" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 3, -0.336%</title></circle>
+<circle cx="681.74" cy="202" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 4, +0.207%</title></circle>
+<circle cx="647.39" cy="202" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 5, -0.059%</title></circle>
+<circle cx="655.98" cy="202" r="5" fill="#516887"/>
+<text x="224" y="239" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">8</text>
+<text x="311" y="239" font-size="15" font-weight="600" fill="#516887" text-anchor="middle">–</text>
+<path d="M555.29 234H724.18" stroke="#516887" stroke-width="1.5"/>
+<text x="1056" y="239" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.01%</text>
+<circle cx="691.71" cy="234" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 1, +0.285%</title></circle>
+<circle cx="639.21" cy="234" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 2, -0.122%</title></circle>
+<circle cx="555.29" cy="234" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 3, -0.773%</title></circle>
+<circle cx="724.18" cy="234" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 4, +0.536%</title></circle>
+<circle cx="654.18" cy="234" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 5, -0.006%</title></circle>
+<circle cx="654.18" cy="234" r="5" fill="#516887"/>
+<text x="224" y="271" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">16</text>
+<text x="311" y="271" font-size="15" font-weight="600" fill="#516887" text-anchor="middle">0</text>
+<path d="M630.42 266H710.24" stroke="#516887" stroke-width="1.5"/>
+<text x="1056" y="271" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.19%</text>
+<circle cx="630.42" cy="266" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 1, -0.191%</title></circle>
+<circle cx="710.24" cy="266" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 2, +0.428%</title></circle>
+<circle cx="679.75" cy="266" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 3, +0.192%</title></circle>
+<circle cx="644.53" cy="266" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 4, -0.081%</title></circle>
+<circle cx="703.23" cy="266" r="4" fill="#fafcff" stroke="#516887" stroke-width="1.5"><title>Pair 5, +0.374%</title></circle>
+<circle cx="679.75" cy="266" r="5" fill="#516887"/>
+<text x="34" y="315" font-size="15" font-weight="650" fill="#1464a2" text-anchor="start">TP · auto · graph</text>
+<text x="34" y="336" font-size="13" font-weight="400" fill="#52677c" text-anchor="start">32 output tokens</text>
+<text x="224" y="315" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">1</text>
+<text x="311" y="315" font-size="15" font-weight="600" fill="#1464a2" text-anchor="middle">192</text>
+<path d="M650.32 310H801.25" stroke="#1464a2" stroke-width="1.5"/>
+<text x="1056" y="315" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.13%</text>
+<circle cx="763.15" cy="310" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 1, +0.838%</title></circle>
+<circle cx="650.32" cy="310" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 2, -0.036%</title></circle>
+<circle cx="668.51" cy="310" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 3, +0.105%</title></circle>
+<circle cx="671.78" cy="310" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 4, +0.130%</title></circle>
+<circle cx="801.25" cy="310" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 5, +1.134%</title></circle>
+<circle cx="671.78" cy="310" r="5" fill="#1464a2"/>
+<text x="224" y="347" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">2</text>
+<text x="311" y="347" font-size="15" font-weight="600" fill="#1464a2" text-anchor="middle">–</text>
+<path d="M652.24 342H780.33" stroke="#1464a2" stroke-width="1.5"/>
+<text x="1056" y="347" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.21%</text>
+<circle cx="780.33" cy="342" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 1, +0.972%</title></circle>
+<circle cx="652.24" cy="342" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 2, -0.021%</title></circle>
+<circle cx="682.23" cy="342" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 3, +0.211%</title></circle>
+<circle cx="670.59" cy="342" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 4, +0.121%</title></circle>
+<circle cx="770.14" cy="342" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 5, +0.893%</title></circle>
+<circle cx="682.23" cy="342" r="5" fill="#1464a2"/>
+<text x="224" y="379" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">4</text>
+<text x="311" y="379" font-size="15" font-weight="600" fill="#1464a2" text-anchor="middle">–</text>
+<path d="M659.29 374H763.0" stroke="#1464a2" stroke-width="1.5"/>
+<text x="1056" y="379" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.42%</text>
+<circle cx="763.0" cy="374" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 1, +0.837%</title></circle>
+<circle cx="659.29" cy="374" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 2, +0.033%</title></circle>
+<circle cx="709.5" cy="374" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 3, +0.422%</title></circle>
+<circle cx="694.27" cy="374" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 4, +0.304%</title></circle>
+<circle cx="725.11" cy="374" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 5, +0.543%</title></circle>
+<circle cx="709.5" cy="374" r="5" fill="#1464a2"/>
+<text x="224" y="411" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">8</text>
+<text x="311" y="411" font-size="15" font-weight="600" fill="#1464a2" text-anchor="middle">–</text>
+<path d="M632.76 406H762.28" stroke="#1464a2" stroke-width="1.5"/>
+<text x="1056" y="411" font-size="16" font-weight="600" fill="#1464a2" text-anchor="end">+0.47%</text>
+<circle cx="762.28" cy="406" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 1, +0.832%</title></circle>
+<circle cx="632.76" cy="406" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 2, -0.172%</title></circle>
+<circle cx="715.69" cy="406" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 3, +0.470%</title></circle>
+<circle cx="708.95" cy="406" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 4, +0.418%</title></circle>
+<circle cx="718.22" cy="406" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 5, +0.490%</title></circle>
+<circle cx="715.69" cy="406" r="5" fill="#1464a2"/>
+<text x="224" y="443" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">16</text>
+<text x="311" y="443" font-size="15" font-weight="600" fill="#1464a2" text-anchor="middle">192</text>
+<path d="M625.45 438H714.72" stroke="#1464a2" stroke-width="1.5"/>
+<text x="1056" y="443" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.15%</text>
+<circle cx="656.01" cy="438" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 1, +0.008%</title></circle>
+<circle cx="635.22" cy="438" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 2, -0.153%</title></circle>
+<circle cx="631.33" cy="438" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 3, -0.183%</title></circle>
+<circle cx="625.45" cy="438" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 4, -0.229%</title></circle>
+<circle cx="714.72" cy="438" r="4" fill="#fafcff" stroke="#1464a2" stroke-width="1.5"><title>Pair 5, +0.463%</title></circle>
+<circle cx="635.22" cy="438" r="5" fill="#1464a2"/>
+<text x="34" y="487" font-size="15" font-weight="650" fill="#087660" text-anchor="start">EP · Triton · eager</text>
+<text x="34" y="508" font-size="13" font-weight="400" fill="#52677c" text-anchor="start">16 output tokens</text>
+<text x="224" y="487" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">1</text>
+<text x="311" y="487" font-size="15" font-weight="600" fill="#087660" text-anchor="middle">192</text>
+<path d="M422.76 482H664.63" stroke="#087660" stroke-width="1.5"/>
+<text x="1056" y="487" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.71%</text>
+<circle cx="563.48" cy="482" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 1, -0.709%</title></circle>
+<circle cx="664.63" cy="482" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 2, +0.075%</title></circle>
+<circle cx="655.48" cy="482" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 3, +0.004%</title></circle>
+<circle cx="422.76" cy="482" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 4, -1.800%</title></circle>
+<circle cx="516.64" cy="482" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 5, -1.073%</title></circle>
+<circle cx="563.48" cy="482" r="5" fill="#087660"/>
+<text x="224" y="519" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">4</text>
+<text x="311" y="519" font-size="15" font-weight="600" fill="#087660" text-anchor="middle">–</text>
+<path d="M404.8 514H741.97" stroke="#087660" stroke-width="1.5"/>
+<text x="1056" y="519" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.42%</text>
+<circle cx="600.76" cy="514" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 1, -0.420%</title></circle>
+<circle cx="741.97" cy="514" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 2, +0.674%</title></circle>
+<circle cx="683.2" cy="514" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 3, +0.219%</title></circle>
+<circle cx="404.8" cy="514" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 4, -1.940%</title></circle>
+<circle cx="535.24" cy="514" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 5, -0.928%</title></circle>
+<circle cx="600.76" cy="514" r="5" fill="#087660"/>
+<text x="224" y="551" font-size="15" font-weight="500" fill="#152f49" text-anchor="middle">16</text>
+<text x="311" y="551" font-size="15" font-weight="600" fill="#087660" text-anchor="middle">192</text>
+<path d="M442.87 546H698.84" stroke="#087660" stroke-width="1.5"/>
+<text x="1056" y="551" font-size="16" font-weight="600" fill="#b35528" text-anchor="end">-0.24%</text>
+<circle cx="624.29" cy="546" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 1, -0.238%</title></circle>
+<circle cx="634.74" cy="546" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 2, -0.157%</title></circle>
+<circle cx="698.84" cy="546" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 3, +0.340%</title></circle>
+<circle cx="442.87" cy="546" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 4, -1.644%</title></circle>
+<circle cx="523.22" cy="546" r="4" fill="#fafcff" stroke="#087660" stroke-width="1.5"><title>Pair 5, -1.022%</title></circle>
+<circle cx="624.29" cy="546" r="5" fill="#087660"/>
+<text x="34" y="612" font-size="14" font-weight="400" fill="#52677c" text-anchor="start">¹ Native moe_sum calls per rank in separate four-token profiles at batches 1 and 16. Startup and profiling are outside request timing.</text>
+<path d="M34 630H1066" stroke="#cbd6e2"/>
+<text x="34" y="662" font-size="17" font-weight="650" fill="#152f49" text-anchor="start">Isolated Triton EP reduction</text>
+<text x="34" y="688" font-size="14" font-weight="400" fill="#52677c" text-anchor="start">Layer 25 · real decode inputs</text>
+<text x="34" y="711" font-size="14" font-weight="400" fill="#52677c" text-anchor="start">CUDA Graph replay · µs per call</text>
+<text x="34" y="734" font-size="14" font-weight="400" fill="#52677c" text-anchor="start">Stock → patch</text>
+<text x="341" y="662" font-size="16" font-weight="650" fill="#087660" text-anchor="start">Batch 1</text>
+<text x="341" y="690" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 0    3.822 → 2.617</text>
+<text x="341" y="716" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 1    3.153 → 2.138</text>
+<text x="587" y="662" font-size="16" font-weight="650" fill="#087660" text-anchor="start">Batch 4</text>
+<text x="587" y="690" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 0    3.822 → 2.679</text>
+<text x="587" y="716" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 1    3.454 → 2.386</text>
+<text x="833" y="662" font-size="16" font-weight="650" fill="#087660" text-anchor="start">Batch 16</text>
+<text x="833" y="690" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 0    4.087 → 2.878</text>
+<text x="833" y="716" font-size="15" font-weight="400" fill="#152f49" text-anchor="start">Rank 1    4.030 → 2.729</text>
+<text x="34" y="762" font-size="14" font-weight="400" fill="#52677c" text-anchor="start">Each backend is paired only with itself. The isolated measurements do not predict model speedup.</text>
+</g></svg>

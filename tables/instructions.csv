@@ -1,0 +1,64 @@
+symbol,fallback,instructions,sha256
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, int, false>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, int, false, false>",1000,edd40d8683c2fa3c3149dd877837bb87bbeb6dd4edd82d43800d414d4d791cef
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, int, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, int, true, false>",1312,dc3b25bc0130d7eaa2d1717f23b3d801e63c695cf7c9243a5bb5bbf7c8b1086c
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, long, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::BFloat16, long, true, false>",1320,4c00a2c7c5789a58294b36a9d741a4f5a64c5a3e58b5d626b5f382045943cf76
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, int, false>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, int, false, false>",936,5674a94b895265f766417f0399ed15c97bcb6dfa22b3bc4803a271a290700b3d
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, int, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, int, true, false>",1240,28550a497d59992c4fec2d4b9460d134cfd3b6f2cd661e58d8e384e69bebf6b8
+"void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, long, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<c10::Half, long, true, false>",1248,85feed92935a5004b8f000aad86fbe4e93ffb80352a13c295fe027df79a54074
+"void vllm::moe::moe_sum_vec_dynamic_kernel<float, int, false>","void vllm::moe::moe_sum_vec_dynamic_kernel<float, int, false, false>",744,467945c2417b263c8461a96ff5e3274a6f862ce689102a21e07cf0d8476cac54
+"void vllm::moe::moe_sum_vec_dynamic_kernel<float, int, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<float, int, true, false>",1432,50de3564a054bf8cb939fdaf9399a2123b922cd6362f7c6acb328125213ee8aa
+"void vllm::moe::moe_sum_vec_dynamic_kernel<float, long, true>","void vllm::moe::moe_sum_vec_dynamic_kernel<float, long, true, false>",1440,50225202de911196180481b8d18dff99e439438dc39dccdffa692391af5cdfdb
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 1, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 1, false, false>",704,5020cca6d3470eb2e24b874b6d86205ab667e0bcbb4e1e5310faa677efc26c6c
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 1, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 1, true, false>",976,b86f53105642c0de3f8d7f667e947065cb1e2de53ec1be822a08c45379f98a29
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 2, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 2, false, false>",592,cf3a089ec3ff4abb85bb1a897f776afec04b95115bf1e272412e6c3f43f5da50
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 2, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 2, true, false>",1248,fb53a5b4e30b599462bf1a7f9f03d90d8dbb7fa29e3f6165e5c995d8cce3cbfb
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 4, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 4, false, false>",296,d69db1428109c9b63164203aa08c7b939dc34deb5dc40f6d41d7c2b209cafe24
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 4, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 4, true, false>",576,677863722ca58fb108635c595ac6a167ce7104f0621e94193de915c78c67ab90
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 6, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 6, false, false>",336,70e5dab9a4d5b70eff9b5be3fcbbbc8a6e72db7806a6a8fef7ca3cb5be3f31c9
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 6, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 6, true, false>",720,e15d2ca5b69f015d8d0febe54c52bf62cfc0d1e4fb13589f45ca9b2ac98babc3
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, false, false>",384,058167e1efc6f04fc4467dad057264a8e401ed7df63472258832d8328b0b411b
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 8, true, false>",872,38804131625b437a1f673a8f5ac1fc4f2a0d76679abd3d807623c80ed0553ee4
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 9, false>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 9, false, false>",408,4c061e730df06c9813bca43c56a95c61e288b00d24a5349a362a484b5070d480
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 9, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, int, 9, true, false>",944,1700a3caead1c23f636c8cf9c9714b8c2544699e2fe200cdc29095ccae8df7ef
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 1, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 1, true, false>",976,b6deb43557f4bd9cb9a2aa34ae7eebdab911bff45ed7f13b37133f700ed375fa
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 2, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 2, true, false>",1248,1b0df997a2423e2a7d74145d5be863d40f4b05eab10a9e30763340708e8b3827
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 4, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 4, true, false>",584,e011d3bb513cc141eb8e8ee837bfcfe7ea4409ef8b52474cd187b08275998fe7
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 6, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 6, true, false>",720,baa69d823c6bf0dcb8222e551ffa2895d0d8877fc0dea93302c531ebdf8e7fa5
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 8, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 8, true, false>",872,3332397636f5758ee3600cab3eabf70e708e1a23789e6c6363320e9ef55361e1
+"void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 9, true>","void vllm::moe::moe_sum_vec_kernel<c10::BFloat16, long, 9, true, false>",944,97be01ef8da2d82ae6320bd704c511ae475fdede48e3ba7dc0dab4d1e55e391f
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 1, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 1, false, false>",680,d87ea78de4eddc24caf9cc761ddd26f6fbf41894e81febc4c8e4e81f8b6120a9
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 1, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 1, true, false>",952,7209c4f87abe5a1e5cf2d38774d50132035636137cf37fd0649c1c17c9395384
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 2, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 2, false, false>",568,2e104de67b7b5787282f405e3351a3cedca5655406ae856e6d2cd71c8e3470c2
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 2, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 2, true, false>",1200,d912a2f6e86f53d7fa42554884fba88256f0e9a96c2df02c03479e99a641b163
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 4, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 4, false, false>",280,4493b41eda0b4963a9bb64610e25972dcced05e7f91c74ffe5f9470c0a7183ea
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 4, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 4, true, false>",544,79dc3eb40a4777bee18de2a19abc0c1d117b87fc41230f12204f8d89889a0c25
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 6, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 6, false, false>",312,af24681f7d449cfea7147d58c05e97eb6388e9934834a129e473a3743d2b3fd3
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 6, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 6, true, false>",672,3c06011b8b67b5e45fe17ebe86a7c453e7cc05c4956a1712ba08353871fea8fd
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 8, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 8, false, false>",352,9175f0a648cb00f3bafd73991e6d8985c270bc26edc6a992c83182bae86058db
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 8, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 8, true, false>",808,e6be82434353eb22cd18715739daba7ddcfbd1901245647bc4f9021b2aaf6190
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 9, false>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 9, false, false>",368,f7685e555e474931cf242f459c58a1d543a01fed989c5ba7f140df6e543bdf8f
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 9, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, int, 9, true, false>",872,ea8c7c0b723575ddd486156450e349b0a02fd8c4a38b0a9f1338781a9d211ba6
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 1, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 1, true, false>",952,7caf2b20fc1dc922626a11549c7e8a0002ced6dab561e5487fe7f3d5caa10dcb
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 2, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 2, true, false>",1200,3597a50367f42a33ea8fa614dc718dea130b969141be74252e7fa236f8a933f5
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 4, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 4, true, false>",544,805e1c86168aba44b61b41cb8fed39662830af35293c951a4299d8ce026a591f
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 6, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 6, true, false>",672,b828754f2311eb23602e1061a942271ea81dd8dfdbd9fd1d96c6a0f81e135e27
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 8, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 8, true, false>",808,85619282c705ffb4de8d9c3314abfd7c659f48fce301340d4aa47264e676f866
+"void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 9, true>","void vllm::moe::moe_sum_vec_kernel<c10::Half, long, 9, true, false>",872,b719efa5308cf4c3974fb0979775b59ab5f484da32290a928cde30b6f4acbc10
+"void vllm::moe::moe_sum_vec_kernel<float, int, 1, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 1, false, false>",600,ebe6af9e24f192e70fbf423d07837b78809a14ee24a1a64776cf04d488f42540
+"void vllm::moe::moe_sum_vec_kernel<float, int, 1, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 1, true, false>",1160,ad85f54c0ae4c975044873e1f42fa3f6b716db823472e754a4e8f74a1851e6b7
+"void vllm::moe::moe_sum_vec_kernel<float, int, 2, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 2, false, false>",640,e83f0a756ab3f74e8836ae146f508f7f0fab2d620cd039af36f74a1a30ebf2c9
+"void vllm::moe::moe_sum_vec_kernel<float, int, 2, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 2, true, false>",968,2c5176bb1bd27daf238912af640c1e82a7e4c46beb2dd466aedf89798d55ea21
+"void vllm::moe::moe_sum_vec_kernel<float, int, 4, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 4, false, false>",520,521b89e22913b9512d9de154e4e2b723316a69d69e26f41b6f1287393e4c7048
+"void vllm::moe::moe_sum_vec_kernel<float, int, 4, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 4, true, false>",424,a990622f871862e7684fe782a67ac82f43d1e7bbcf265c9c9bedd0fcd8bd6055
+"void vllm::moe::moe_sum_vec_kernel<float, int, 6, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 6, false, false>",576,079a201de4ec28b89bc24c5dbe1ef3b7101ac20dd5d4b91222bf4cadfe8f46d6
+"void vllm::moe::moe_sum_vec_kernel<float, int, 6, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 6, true, false>",496,d9f6cea3c50ea93cd2c7529d002a1621455b0badf1ec465957ffed3c120ae40d
+"void vllm::moe::moe_sum_vec_kernel<float, int, 8, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 8, false, false>",248,e8fe284da606c15f9ad06888f917653116ff591178446b5ba91756ef6dcdea06
+"void vllm::moe::moe_sum_vec_kernel<float, int, 8, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 8, true, false>",568,1dda16287d017926f8ba69017a959c97743e3327ab626a804ad4d010f795a9b7
+"void vllm::moe::moe_sum_vec_kernel<float, int, 9, false>","void vllm::moe::moe_sum_vec_kernel<float, int, 9, false, false>",256,544e6a70a2c89735fa526409d7b14f01b41710770ae814c476a455013642eaac
+"void vllm::moe::moe_sum_vec_kernel<float, int, 9, true>","void vllm::moe::moe_sum_vec_kernel<float, int, 9, true, false>",600,b271673672d18f7769d83aaa0074eea61dbb6d25740e842074a9802e2d2934ca
+"void vllm::moe::moe_sum_vec_kernel<float, long, 1, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 1, true, false>",1168,e102b533ea882645dacd4db2c7b14ab0de5089f8ceb5d34d5086980e6878ef03
+"void vllm::moe::moe_sum_vec_kernel<float, long, 2, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 2, true, false>",968,31cd997d1e65d9c99551d8b5b9ceeed7d5eeb10eb9323c2f308b6dac686f191e
+"void vllm::moe::moe_sum_vec_kernel<float, long, 4, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 4, true, false>",424,4ad22594b0e465f0416db0aadcbaa8c56f279c3e715efc61404f32708b1d6cd8
+"void vllm::moe::moe_sum_vec_kernel<float, long, 6, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 6, true, false>",496,3140fae98c37142c07c3578369837db5f0373fe256c5162ce20d311bf51eb35c
+"void vllm::moe::moe_sum_vec_kernel<float, long, 8, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 8, true, false>",568,b1da4bdb719ae302f50fdc217dcc77947b55a1f3e953ea610c6744187e56db01
+"void vllm::moe::moe_sum_vec_kernel<float, long, 9, true>","void vllm::moe::moe_sum_vec_kernel<float, long, 9, true, false>",600,505a3600bfd53b974a40e3a322b8303810e87df5b93b8734dfcdbdbe1700726e

@@ -1,0 +1,95 @@
+B200 mask sweep prior                  n= 932  1.135744x  [1.133928, 1.136248]  worst=0.91515  >2% slower=32
+B200 mask sweep fixed                  n= 932  1.210981x  [1.209020, 1.211457]  worst=0.98837  >2% slower=0
+H100 final eager primary fast          n= 224  1.088432x  [1.067970, 1.093885]  worst=0.98334  >2% slower=0
+H100 final eager primary stock         n= 224  1.093674x  [1.070862, 1.096319]  worst=0.98334  >2% slower=0
+H100 final eager B200_target wheel     n=   6  1.458497x  [1.406712, 1.464000]  worst=1.12751  >2% slower=0
+H100 final eager active wheel          n= 352  1.148737x  [1.119942, 1.157847]  worst=0.98444  >2% slower=0
+H100 final eager all wheel             n= 532  1.095702x  [1.077026, 1.101907]  worst=0.98444  >2% slower=0
+H100 final eager primary wheel         n= 224  1.089998x  [1.071551, 1.096342]  worst=0.98449  >2% slower=0
+H100 final graph primary fast          n= 672  1.285722x  [1.284852, 1.289021]  worst=0.99654  >2% slower=0
+H100 final graph primary stock         n= 672  1.286291x  [1.285544, 1.289567]  worst=0.99680  >2% slower=0
+H100 final graph B200_target wheel     n=  34  1.771749x  [1.757543, 1.774610]  worst=1.42826  >2% slower=0
+H100 final graph active wheel          n=1484  1.462812x  [1.461448, 1.463585]  worst=1.12494  >2% slower=0
+H100 final graph all wheel             n=2431  1.261475x  [1.260706, 1.261809]  worst=0.99642  >2% slower=0
+H100 final graph primary wheel         n= 672  1.286337x  [1.285453, 1.289746]  worst=0.99703  >2% slower=0
+B200 final eager primary fast          n= 224  1.010115x  [1.007438, 1.013786]  worst=0.98084  >2% slower=0
+B200 final eager primary stock         n= 224  1.015693x  [1.009925, 1.019187]  worst=0.98238  >2% slower=0
+B200 final eager B200_target wheel     n=   6  1.069193x  [1.062097, 1.081275]  worst=0.99858  >2% slower=0
+B200 final eager active wheel          n= 352  1.021456x  [1.018943, 1.023903]  worst=0.98323  >2% slower=0
+B200 final eager all wheel             n= 532  1.016152x  [1.015335, 1.018621]  worst=0.98323  >2% slower=0
+B200 final eager primary wheel         n= 224  1.019810x  [1.018774, 1.022189]  worst=0.98323  >2% slower=0
+B200 final graph primary fast          n= 672  1.175673x  [1.175547, 1.176122]  worst=0.98370  >2% slower=0
+B200 final graph primary stock         n= 672  1.178811x  [1.178672, 1.179424]  worst=0.98756  >2% slower=0
+B200 final graph B200_target wheel     n=  34  1.222395x  [1.221094, 1.224877]  worst=1.19333  >2% slower=0
+B200 final graph active wheel          n=1484  1.267640x  [1.266862, 1.267883]  worst=1.08601  >2% slower=0
+B200 final graph all wheel             n=2431  1.155029x  [1.154636, 1.155115]  worst=0.98330  >2% slower=0
+B200 final graph primary wheel         n= 672  1.177606x  [1.177531, 1.177982]  worst=0.98540  >2% slower=0
+B200 large graph all fast              n=1176  0.992293x  [0.992081, 0.993080]  worst=0.91789  >2% slower=70
+B200 large graph all stock             n=1176  0.999858x  [0.999184, 1.000274]  worst=0.94707  >2% slower=21
+B200 large graph all wheel             n=1176  0.996894x  [0.996401, 0.998005]  worst=0.92857  >2% slower=47
+audit graph flagged fast release       n=  56  0.992654x  [0.991679, 0.994054]  worst=0.97472  >2% slower=4
+audit graph flagged stock release      n=  56  1.000249x  [0.999305, 1.000863]  worst=0.99648  >2% slower=0
+audit graph flagged wheel release      n=  56  0.993053x  [0.992046, 0.994442]  worst=0.97472  >2% slower=4
+audit graph flagged fast sham          n=  56  0.993125x  [0.992060, 0.993658]  worst=0.97923  >2% slower=2
+audit graph flagged stock sham         n=  56  1.000263x  [0.999690, 1.001510]  worst=0.99578  >2% slower=0
+audit graph flagged wheel sham         n=  56  0.993507x  [0.992427, 0.993900]  worst=0.97923  >2% slower=2
+envelope eager active fast release     n=  30  1.126731x  [1.117404, 1.152866]  worst=1.00058  >2% slower=0
+envelope eager flagged fast release    n=   3  1.141369x  [1.121933, 1.141855]  worst=1.00004  >2% slower=0
+envelope eager native fast release     n=   2  1.000048x  [0.999938, 1.000093]  worst=1.00004  >2% slower=0
+envelope graph active fast release     n=  30  1.182966x  [1.181650, 1.191379]  worst=1.15582  >2% slower=0
+envelope graph flagged fast release    n=  74  0.996197x  [0.994574, 0.996845]  worst=0.97795  >2% slower=6
+envelope graph native fast release     n=  73  0.994136x  [0.992627, 0.994934]  worst=0.97795  >2% slower=6
+envelope eager active stock release    n=  30  1.126768x  [1.118962, 1.152999]  worst=1.00060  >2% slower=0
+envelope eager flagged stock release   n=   3  1.141761x  [1.134282, 1.142061]  worst=1.00007  >2% slower=0
+envelope eager native stock release    n=   2  1.000099x  [0.999994, 1.000156]  worst=1.00007  >2% slower=0
+envelope graph active stock release    n=  30  1.185220x  [1.184219, 1.193205]  worst=1.15833  >2% slower=0
+envelope graph flagged stock release   n=  74  1.001662x  [1.000317, 1.002930]  worst=0.99612  >2% slower=0
+envelope graph native stock release    n=  73  0.999636x  [0.998429, 1.000922]  worst=0.99612  >2% slower=0
+envelope eager active wheel release    n=  30  1.126839x  [1.117490, 1.152934]  worst=1.00059  >2% slower=0
+envelope eager flagged wheel release   n=   3  1.141401x  [1.121933, 1.141870]  worst=1.00004  >2% slower=0
+envelope eager native wheel release    n=   2  1.000093x  [0.999958, 1.000103]  worst=1.00004  >2% slower=0
+envelope graph active wheel release    n=  30  1.182968x  [1.181875, 1.191432]  worst=1.15582  >2% slower=0
+envelope graph flagged wheel release   n=  74  0.996308x  [0.994961, 0.997432]  worst=0.97795  >2% slower=6
+envelope graph native wheel release    n=  73  0.994249x  [0.993019, 0.995528]  worst=0.97795  >2% slower=6
+envelope eager active fast sham        n=  30  0.999911x  [0.998621, 0.999972]  worst=0.99926  >2% slower=0
+envelope eager flagged fast sham       n=   3  0.999621x  [0.989182, 1.000029]  worst=0.99926  >2% slower=0
+envelope eager native fast sham        n=   2  0.999906x  [0.999801, 1.000062]  worst=0.99992  >2% slower=0
+envelope graph active fast sham        n=  30  0.997988x  [0.997543, 0.998444]  worst=0.99358  >2% slower=0
+envelope graph flagged fast sham       n=  74  0.993629x  [0.992979, 0.995259]  worst=0.97567  >2% slower=6
+envelope graph native fast sham        n=  73  0.993551x  [0.992912, 0.995196]  worst=0.97567  >2% slower=6
+envelope eager active stock sham       n=  30  1.000021x  [0.999960, 1.000036]  worst=0.99982  >2% slower=0
+envelope eager flagged stock sham      n=   3  1.000069x  [0.999857, 1.000369]  worst=0.99994  >2% slower=0
+envelope eager native stock sham       n=   2  0.999994x  [0.999801, 1.000141]  worst=0.99994  >2% slower=0
+envelope graph active stock sham       n=  30  0.999945x  [0.999741, 1.000346]  worst=0.99833  >2% slower=0
+envelope graph flagged stock sham      n=  74  0.999599x  [0.999114, 0.999905]  worst=0.99851  >2% slower=0
+envelope graph native stock sham       n=  73  0.999597x  [0.999100, 0.999899]  worst=0.99851  >2% slower=0
+envelope eager active wheel sham       n=  30  1.000013x  [0.998698, 1.000038]  worst=0.99926  >2% slower=0
+envelope eager flagged wheel sham      n=   3  0.999694x  [0.989182, 1.000057]  worst=0.99926  >2% slower=0
+envelope eager native wheel sham       n=   2  0.999949x  [0.999886, 1.000062]  worst=0.99992  >2% slower=0
+envelope graph active wheel sham       n=  30  0.998169x  [0.997763, 0.998445]  worst=0.99358  >2% slower=0
+envelope graph flagged wheel sham      n=  74  0.994017x  [0.993090, 0.995845]  worst=0.97567  >2% slower=6
+envelope graph native wheel sham       n=  73  0.993943x  [0.993024, 0.995789]  worst=0.97567  >2% slower=6
+installed eager_us all                 n= 480  1.058162x  [1.045468, 1.060544]  worst=0.97668  >2% slower=3
+installed eager_us native              n= 246  0.999168x  [0.986779, 1.011668]  worst=0.97668  >2% slower=3
+installed eager_us active              n= 234  1.115522x  [1.110935, 1.123941]  worst=0.98978  >2% slower=0
+installed eager_us ep_active           n= 104  1.279896x  [1.260065, 1.289320]  worst=1.00732  >2% slower=0
+installed eager_us plain_active        n= 130  1.004442x  [0.990165, 1.007047]  worst=0.98978  >2% slower=0
+installed graph_us all                 n= 480  1.210835x  [1.205172, 1.212331]  worst=0.97966  >2% slower=1
+installed graph_us native              n= 246  0.999645x  [0.995110, 1.002255]  worst=0.97966  >2% slower=1
+installed graph_us active              n= 234  1.480309x  [1.473984, 1.481129]  worst=1.12047  >2% slower=0
+installed graph_us ep_active           n= 104  1.680090x  [1.669863, 1.687162]  worst=1.37949  >2% slower=0
+installed graph_us plain_active        n= 130  1.334572x  [1.331754, 1.339163]  worst=1.12047  >2% slower=0
+Verified 200 cases per build and 450 paired distributed checks.
+engine matched timed batches 125
+engine decode_ms_per_token             n=   5  1.000025x  [0.999417, 1.002734]  worst=0.99786  >2% slower=0
+engine ttft_ms                         n=   5  0.994721x  [0.980950, 1.002379]  worst=0.99351  >2% slower=0
+engine wall_ms                         n=   5  0.999999x  [0.997048, 1.003179]  worst=0.99777  >2% slower=0
+tp matched timed batches 125
+tp decode_ms_per_token                 n=   5  1.003764x  [1.000915, 1.008162]  worst=0.99936  >2% slower=0
+tp ttft_ms                             n=   5  1.002356x  [0.975920, 1.020272]  worst=0.99988  >2% slower=0
+tp wall_ms                             n=   5  1.002058x  [0.999300, 1.007099]  worst=0.99847  >2% slower=0
+EP layer 25                            n=   6  1.452596x  [1.445116, 1.454365]  worst=1.41944  >2% slower=0
+probe matched timed batches 45
+probe decode_ms_per_token              n=   3  0.995944x  [0.982465, 1.002333]  worst=0.99370  >2% slower=0
+probe ttft_ms                          n=   3  0.995482x  [0.987032, 1.005843]  worst=0.99087  >2% slower=0
+probe wall_ms                          n=   3  0.995463x  [0.982370, 1.001983]  worst=0.99296  >2% slower=0
