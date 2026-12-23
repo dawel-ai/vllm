@@ -1,0 +1,48 @@
+H100
+  primary/graph       6 shapes   1.51609x  [1.51352, 1.51836]   worst 1.48574x
+  hit/graph          27 shapes   1.39887x  [1.39765, 1.40165]   worst 1.20093x
+  hit/op             27 shapes   0.99515x  [0.99259, 1.01426]   worst 0.98954x
+  hit/full           25 shapes   1.00547x  [0.98852, 1.01725]   worst 0.99529x
+  fallback/op        13 shapes   0.99740x  [0.99058, 1.01176]   worst 0.99217x
+  fallback/graph     13 shapes   1.00031x  [0.99383, 1.00398]   worst 0.98782x
+  Slow in all five process sets (>2% vs A / vs A and C) 0 0
+  topk T1024 fp16 K4  A/B 0.98954  C/B 1.00623  A/C 0.99685  worst A/B across this set 0.98954
+B200
+  primary/graph       6 shapes   1.64616x  [1.61803, 1.70299]   worst 1.59379x
+  hit/graph          27 shapes   1.49104x  [1.47885, 1.50861]   worst 1.27492x
+  hit/op             27 shapes   0.98800x  [0.98611, 1.00085]   worst 0.97418x
+  hit/full           25 shapes   0.98649x  [0.96866, 1.00566]   worst 0.97450x
+  fallback/op        13 shapes   0.98528x  [0.98422, 0.99389]   worst 0.97571x
+  fallback/graph     13 shapes   0.99746x  [0.98741, 1.00561]   worst 0.97742x
+  Slow in all five process sets (>2% vs A / vs A and C) 0 0
+  topk T1024 fp16 K4  A/B 0.98546  C/B 1.00224  A/C 0.98414  worst A/B across this set 0.97418
+  rotation T1024 fp16 K4  A/B 1.00244  C/B 1.00514  A/C 0.99902  worst A/B across this set 0.98724
+B200b
+  primary/graph       6 shapes   1.61078x  [1.57838, 1.64811]   worst 1.59596x
+  hit/graph          27 shapes   1.48881x  [1.47938, 1.51158]   worst 1.29110x
+  hit/op             27 shapes   1.00497x  [0.98287, 1.00581]   worst 0.97772x
+  fallback/op        13 shapes   0.99566x  [0.98528, 1.00783]   worst 0.98669x
+  fallback/graph     13 shapes   1.00221x  [0.99672, 1.01292]   worst 0.99386x
+  Slow in all five process sets (>2% vs A / vs A and C) 0 0
+  topk T1024 fp16 K4  A/B 0.98340  C/B 0.99444  A/C 0.99578  worst A/B across this set 0.97772
+  rotation T1024 fp16 K4  A/B 1.00128  C/B 1.01209  A/C 0.99859  worst A/B across this set 0.98533
+Earlier Eager observation 0.90239
+Reconstructed 4,540 records with the digest of both original output files.
+Compared against the CUDA changes from #74535
+  primary/graph stock/ours 1.63500  stock/prior 1.26122  prior/ours 1.30068  stronger/ours 1.30068
+  all/graph stock/ours 1.49088  stock/prior 1.26084  prior/ours 1.17874  stronger/ours 1.17874
+  all/op stock/ours 0.99494  stock/prior 1.00173  prior/ours 1.00188  stronger/ours 0.99104
+  all/full stock/ours 0.99516  stock/prior 0.99356  prior/ours 1.00611  stronger/ours 0.99353
+  Graph wins over both 125 of 125
+qwen  120 batches   1.00987x [1.00839, 1.01196]   -0.978% wall time
+  stock   0/2304   10.1285 ms summed
+  patched   2112/2304   7.4607 ms summed
+coder  120 batches   1.00995x [1.00824, 1.01067]   -0.985% wall time
+  stock   0/2304   10.1571 ms summed
+  patched   2112/2304   7.5931 ms summed
+eager  45 batches   0.99122x [0.98343, 1.01243]   +0.886% wall time
+  stock   0/2304   10.0044 ms summed
+  patched   2112/2304   7.3603 ms summed
+HTTP single  20 requests   1.01198x [1.00680, 1.01403]
+HTTP fixed  320 requests   1.00355x [0.98978, 1.01176]
+HTTP burst  640 requests   1.06719x [0.94615, 1.16932]

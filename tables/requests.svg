@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="446" viewBox="0 0 1040 446" font-family="Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="39" font-size="25" fill="#132d46" font-weight="650" text-anchor="start">Two H100s  /  complete generation and streaming</text>
+<text x="30" y="72" font-size="18" fill="#486176" font-weight="400" text-anchor="start">Wall time saved vs stock  ·  TP2 + expert parallelism  ·  five independent pairs per row</text>
+<line x1="344" x2="344" y1="118" y2="350" stroke="#dce5ea" stroke-width="1"/>
+<text x="344" y="108" font-size="16" fill="#486176" font-weight="400" text-anchor="middle">-2%</text>
+<line x1="475" x2="475" y1="118" y2="350" stroke="#dce5ea" stroke-width="1"/>
+<text x="475" y="108" font-size="16" fill="#486176" font-weight="400" text-anchor="middle">-1%</text>
+<line x1="606" x2="606" y1="118" y2="350" stroke="#486176" stroke-width="2"/>
+<text x="606" y="108" font-size="16" fill="#486176" font-weight="400" text-anchor="middle">0%</text>
+<line x1="737" x2="737" y1="118" y2="350" stroke="#dce5ea" stroke-width="1"/>
+<text x="737" y="108" font-size="16" fill="#486176" font-weight="400" text-anchor="middle">1%</text>
+<line x1="868" x2="868" y1="118" y2="350" stroke="#dce5ea" stroke-width="1"/>
+<text x="868" y="108" font-size="16" fill="#486176" font-weight="400" text-anchor="middle">2%</text>
+<text x="985" y="108" font-size="16" fill="#486176" font-weight="650" text-anchor="end">Median</text>
+<text x="30" y="146" font-size="18" fill="#132d46" font-weight="650" text-anchor="start">Qwen3  /  Graph</text>
+<line x1="714.9907997970361" x2="760.7751791935327" y1="140" y2="140" stroke="#04776b" stroke-width="3"/>
+<circle cx="714.9907997970361" cy="140" r="4" fill="#04776b"/>
+<circle cx="734.0613136605057" cy="140" r="4" fill="#04776b"/>
+<circle cx="760.7751791935327" cy="140" r="4" fill="#04776b"/>
+<circle cx="736.8134408451837" cy="140" r="4" fill="#04776b"/>
+<circle cx="721.5271399122429" cy="140" r="4" fill="#04776b"/>
+<circle cx="734.0613136605057" cy="140" r="9" fill="white"/>
+<circle cx="734.0613136605057" cy="140" r="7" fill="#04776b"/>
+<text x="990" y="146" font-size="18" fill="#04776b" font-weight="650" text-anchor="end">+0.98%</text>
+<text x="30" y="193" font-size="18" fill="#132d46" font-weight="650" text-anchor="start">Qwen3 Coder  /  Graph</text>
+<line x1="713.1209605994529" x2="744.3132519701546" y1="187" y2="187" stroke="#04776b" stroke-width="3"/>
+<circle cx="727.0200326989054" cy="187" r="4" fill="#04776b"/>
+<circle cx="713.1209605994529" cy="187" r="4" fill="#04776b"/>
+<circle cx="744.3132519701546" cy="187" r="4" fill="#04776b"/>
+<circle cx="735.0548083130464" cy="187" r="4" fill="#04776b"/>
+<circle cx="740.979990174099" cy="187" r="4" fill="#04776b"/>
+<circle cx="735.0548083130464" cy="187" r="9" fill="white"/>
+<circle cx="735.0548083130464" cy="187" r="7" fill="#04776b"/>
+<text x="990" y="193" font-size="18" fill="#04776b" font-weight="650" text-anchor="end">+0.99%</text>
+<text x="30" y="240" font-size="18" fill="#132d46" font-weight="650" text-anchor="start">Qwen3  /  Eager</text>
+<line x1="385.27261669867204" x2="766.8553063057041" y1="234" y2="234" stroke="#be4233" stroke-width="3"/>
+<circle cx="559.4741822002909" cy="234" r="4" fill="#be4233"/>
+<circle cx="489.93106401592297" cy="234" r="4" fill="#be4233"/>
+<circle cx="385.27261669867204" cy="234" r="4" fill="#be4233"/>
+<circle cx="766.8553063057041" cy="234" r="4" fill="#be4233"/>
+<circle cx="469.13906478364277" cy="234" r="4" fill="#be4233"/>
+<circle cx="489.93106401592297" cy="234" r="9" fill="white"/>
+<circle cx="489.93106401592297" cy="234" r="7" fill="#be4233"/>
+<text x="990" y="240" font-size="18" fill="#be4233" font-weight="650" text-anchor="end">-0.89%</text>
+<line x1="30" x2="1006" y1="264" y2="264" stroke="#dce5ea" stroke-width="1"/>
+<text x="30" y="303" font-size="18" fill="#132d46" font-weight="650" text-anchor="start">HTTP  /  single</text>
+<line x1="694.5349525396379" x2="787.2915939266123" y1="297" y2="297" stroke="#04776b" stroke-width="3"/>
+<circle cx="694.5349525396379" cy="297" r="4" fill="#04776b"/>
+<circle cx="761.1087932136043" cy="297" r="4" fill="#04776b"/>
+<circle cx="787.2915939266123" cy="297" r="4" fill="#04776b"/>
+<circle cx="786.725534225066" cy="297" r="4" fill="#04776b"/>
+<circle cx="750.8538213497982" cy="297" r="4" fill="#04776b"/>
+<circle cx="761.1087932136043" cy="297" r="9" fill="white"/>
+<circle cx="761.1087932136043" cy="297" r="7" fill="#04776b"/>
+<text x="990" y="303" font-size="18" fill="#04776b" font-weight="650" text-anchor="end">+1.18%</text>
+<text x="30" y="350" font-size="18" fill="#132d46" font-weight="650" text-anchor="start">HTTP  /  fixed arrivals</text>
+<line x1="470.73452805548993" x2="758.2363095758114" y1="344" y2="344" stroke="#04776b" stroke-width="3"/>
+<circle cx="470.73452805548993" cy="344" r="4" fill="#04776b"/>
+<circle cx="758.2363095758114" cy="344" r="4" fill="#04776b"/>
+<circle cx="652.3421822286057" cy="344" r="4" fill="#04776b"/>
+<circle cx="663.6295398102122" cy="344" r="4" fill="#04776b"/>
+<circle cx="543.2468375530958" cy="344" r="4" fill="#04776b"/>
+<circle cx="652.3421822286057" cy="344" r="9" fill="white"/>
+<circle cx="652.3421822286057" cy="344" r="7" fill="#04776b"/>
+<text x="990" y="350" font-size="18" fill="#04776b" font-weight="650" text-anchor="end">+0.35%</text>
+<line x1="30" x2="1008" y1="372" y2="372" stroke="#dce5ea" stroke-width="1"/>
+<text x="30" y="398" font-size="16" fill="#486176" font-weight="400" text-anchor="start">Lines show the full observed range. Larger dots mark medians. Negative values mean slower requests.</text>
+<text x="30" y="425" font-size="16" fill="#486176" font-weight="400" text-anchor="start">Burst traffic is off this scale (-5.7% to +14.5%). See the HTTP table for all three regimes.</text>
+</svg>

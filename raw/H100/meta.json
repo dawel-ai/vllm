@@ -1,0 +1,80 @@
+{
+  "base": "c389fd6fa035d0f650b1ceb9e653d3a9dcbd1247",
+  "builds": {
+    "patched": {
+      "library": "2834ca51468639e46bb0235cc6ada35bbec71c39c2e07978e14ec581bf026d86",
+      "source": "35c4158ecc9959c21bf0a10ee24210c3b7df2ce765ee23749a342ade42ed6746"
+    },
+    "stock": {
+      "library": "6d5d8346894edc2e6a419be1b40f9da71d3ffc6c156487bd468e6f87d89c1b06",
+      "source": "ceba9ab5a57996013df31ddf2f4208d3a818d85e9a64929cd10661bd6689a0d3"
+    }
+  },
+  "coder": {
+    "log_counts": {
+      "FlashInfer Allreduce": 10,
+      "FlashInferCuteDslNvFp4LinearKernel": 0,
+      "FlashInferExperts [w=": 10,
+      "FlashInferFp8DeepGemmDynamicBlockLinearKernel": 10,
+      "Using MoEPrepareAndFinalizeNoDPEPModular": 10
+    },
+    "rc": 0,
+    "records": 572
+  },
+  "cross": {
+    "rc": 0,
+    "records": 230
+  },
+  "eager": {
+    "log_counts": {
+      "FlashInfer Allreduce": 10,
+      "FlashInferCuteDslNvFp4LinearKernel": 0,
+      "FlashInferExperts [w=": 10,
+      "FlashInferFp8DeepGemmDynamicBlockLinearKernel": 10,
+      "Using MoEPrepareAndFinalizeNoDPEPModular": 10
+    },
+    "rc": 0,
+    "records": 352
+  },
+  "hardware": [
+    "NVIDIA H100 80GB HBM3, 580.196.07, 9.0, 81559 MiB, 700.00 W, 700.00 W",
+    "NVIDIA H100 80GB HBM3, 580.196.07, 9.0, 81559 MiB, 700.00 W, 700.00 W",
+    "NVIDIA H100 80GB HBM3, 580.196.07, 9.0, 81559 MiB, 700.00 W, 700.00 W",
+    "NVIDIA H100 80GB HBM3, 580.196.07, 9.0, 81559 MiB, 700.00 W, 700.00 W",
+    "Cuda compilation tools, release 13.4, V13.4.92",
+    "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "2.14.0+cu130 13.0 4"
+  ],
+  "packages": [
+    "cmake==4.2.3",
+    "flashinfer-python==0.7.7",
+    "ninja==1.13.2",
+    "numpy==2.3.5",
+    "nvidia-cutlass-dsl==4.8.0",
+    "torch==2.14.0",
+    "transformers==5.22.2",
+    "triton==3.8.0"
+  ],
+  "qwen": {
+    "log_counts": {
+      "FlashInfer Allreduce": 10,
+      "FlashInferCuteDslNvFp4LinearKernel": 0,
+      "FlashInferExperts [w=": 10,
+      "FlashInferFp8DeepGemmDynamicBlockLinearKernel": 10,
+      "Using MoEPrepareAndFinalizeNoDPEPModular": 10
+    },
+    "rc": 0,
+    "records": 572
+  },
+  "service": {
+    "log_counts": {
+      "FlashInfer Allreduce": 10,
+      "FlashInferCuteDslNvFp4LinearKernel": 0,
+      "FlashInferExperts [w=": 10,
+      "FlashInferFp8DeepGemmDynamicBlockLinearKernel": 10,
+      "Using MoEPrepareAndFinalizeNoDPEPModular": 10
+    },
+    "rc": 0,
+    "records": 160
+  }
+}

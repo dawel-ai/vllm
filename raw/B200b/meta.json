@@ -1,0 +1,35 @@
+{
+  "base": "f3398ba933a38206e8503d022fe57dc9b91de871",
+  "builds": {
+    "patched": {
+      "library": "075657b4a2f2771e5af0b2928f8806a003f08a042e148d957ac5e22ef020440c",
+      "source": "35c4158ecc9959c21bf0a10ee24210c3b7df2ce765ee23749a342ade42ed6746"
+    },
+    "stock": {
+      "library": "1e0065848de17e2604cfdf0b144b1210dcce058b44e9e631b8c61a10f182833f",
+      "source": "ceba9ab5a57996013df31ddf2f4208d3a818d85e9a64929cd10661bd6689a0d3"
+    }
+  },
+  "cross": {
+    "rc": 0,
+    "records": 230
+  },
+  "hardware": [
+    "NVIDIA B200, 580.196.07, 10.0, 183359 MiB, 1000.00 W, 1000.00 W",
+    "Cuda compilation tools, release 13.4, V13.4.92",
+    "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "2.14.0+cu130 13.0 1"
+  ],
+  "packages": [
+    "flashinfer-python==0.7.7",
+    "ninja==1.13.2",
+    "numpy==2.3.5",
+    "nvidia-cutlass-dsl==4.9.0",
+    "torch==2.14.0",
+    "triton==3.8.0"
+  ],
+  "rotation": {
+    "rc": 0,
+    "records": 78
+  }
+}
