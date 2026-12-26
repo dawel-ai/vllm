@@ -1,0 +1,20 @@
+Device   case        stock ms   F ms    delta ms   speed  wins   log-ratio 95% CI as latency change
+H100     decode1      756.446  711.554   -44.947  1.0632   6/6    [-5.96%, -5.90%]
+H100     decode2      761.714  721.978   -40.022  1.0555   6/6    [-6.08%, -4.75%]
+H100     five           8.784    8.803     0.017  0.9981   3/6    [-0.32%, +0.69%]
+H100     middle       193.656  182.659   -11.039  1.0604   6/6    [-5.75%, -5.61%]
+H100     natural       11.291   11.152    -0.138  1.0124   4/6    [-2.11%, +0.84%]
+H100     primary512    14.865   14.865     0.062  0.9958   2/6    [-0.28%, +0.75%]
+H100     short         11.247   11.280    -0.063  1.0056   4/6    [-1.88%, +1.59%]
+H200     decode1      602.246  552.369   -49.754  1.0902   6/6    [-8.32%, -8.20%]
+H200     decode2      614.835  577.826   -37.234  1.0645   6/6    [-6.19%, -5.96%]
+H200     natural       13.236   13.209    -0.019  1.0014   4/6    [-0.61%, +0.68%]
+H200     primary512    16.093   16.091    -0.069  1.0043   5/6    [-0.98%, +0.02%]
+H200     short         13.275   13.248    -0.017  1.0013   3/6    [-0.50%, +0.53%]
+H100 different long continuations vs A (F, P, total) 22 20 36
+H200 different long continuations vs A (F, P, total) 20 2 36
+Eager verified for 25 shapes, 5 pairs and 1,440 sequences
+WikiText-2 delta NLL +0.0001213, KL 0.0007128, top-1 changes 406
+A exact matches {'math': 7, 'python': 1}
+P exact matches {'math': 7, 'python': 1}
+F exact matches {'math': 7, 'python': 1}

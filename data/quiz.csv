@@ -1,0 +1,73 @@
+arm,exact,family,p,prediction,question,ref,tag
+A,True,math,1,191,What is 38 * 5 + 1?,191,h1A
+A,False,python,1,37,What does Python print for print(sum(i % 5 for i in range(38)))?,73,h1A
+A,True,math,1,157,What is 39 * 4 + 1?,157,h1A
+A,False,python,1,45,What does Python print for print(sum(i % 4 for i in range(39)))?,57,h1A
+F,True,math,1,191,What is 38 * 5 + 1?,191,h1F
+F,False,python,1,14,What does Python print for print(sum(i % 5 for i in range(38)))?,73,h1F
+F,True,math,1,157,What is 39 * 4 + 1?,157,h1F
+F,False,python,1,45,What does Python print for print(sum(i % 4 for i in range(39)))?,57,h1F
+P,True,math,1,191,What is 38 * 5 + 1?,191,h1P
+P,False,python,1,14,What does Python print for print(sum(i % 5 for i in range(38)))?,73,h1P
+P,True,math,1,157,What is 39 * 4 + 1?,157,h1P
+P,False,python,1,45,What does Python print for print(sum(i % 4 for i in range(39)))?,57,h1P
+A,True,math,2,317,What is 45 * 7 + 2?,317,h2A
+A,False,python,2,153,What does Python print for print(sum(i % 7 for i in range(45)))?,129,h2A
+A,False,math,2,280,What is 46 * 6 + 2?,278,h2A
+A,False,python,2,114,What does Python print for print(sum(i % 6 for i in range(46)))?,111,h2A
+F,True,math,2,317,What is 45 * 7 + 2?,317,h2F
+F,False,python,2,153,What does Python print for print(sum(i % 7 for i in range(45)))?,129,h2F
+F,False,math,2,280,What is 46 * 6 + 2?,278,h2F
+F,False,python,2,117,What does Python print for print(sum(i % 6 for i in range(46)))?,111,h2F
+P,True,math,2,317,What is 45 * 7 + 2?,317,h2P
+P,False,python,2,153,What does Python print for print(sum(i % 7 for i in range(45)))?,129,h2P
+P,False,math,2,280,What is 46 * 6 + 2?,278,h2P
+P,False,python,2,114,What does Python print for print(sum(i % 6 for i in range(46)))?,111,h2P
+A,True,math,3,471,What is 52 * 9 + 3?,471,h3A
+A,False,python,3,153,What does Python print for print(sum(i % 9 for i in range(52)))?,201,h3A
+A,False,math,3,429,What is 53 * 8 + 3?,427,h3A
+A,False,python,3,204,What does Python print for print(sum(i % 8 for i in range(53)))?,178,h3A
+F,True,math,3,471,What is 52 * 9 + 3?,471,h3F
+F,False,python,3,153,What does Python print for print(sum(i % 9 for i in range(52)))?,201,h3F
+F,False,math,3,429,What is 53 * 8 + 3?,427,h3F
+F,False,python,3,102,What does Python print for print(sum(i % 8 for i in range(53)))?,178,h3F
+P,True,math,3,471,What is 52 * 9 + 3?,471,h3P
+P,False,python,3,153,What does Python print for print(sum(i % 9 for i in range(52)))?,201,h3P
+P,False,math,3,429,What is 53 * 8 + 3?,427,h3P
+P,False,python,3,204,What does Python print for print(sum(i % 8 for i in range(53)))?,178,h3P
+A,False,math,4,643,What is 59 * 11 + 4?,653,h4A
+A,False,python,4,270,What does Python print for print(sum(i % 11 for i in range(59)))?,281,h4A
+A,True,math,4,604,What is 60 * 10 + 4?,604,h4A
+A,True,python,4,270,What does Python print for print(sum(i % 10 for i in range(60)))?,270,h4A
+F,False,math,4,643,What is 59 * 11 + 4?,653,h4F
+F,False,python,4,270,What does Python print for print(sum(i % 11 for i in range(59)))?,281,h4F
+F,True,math,4,604,What is 60 * 10 + 4?,604,h4F
+F,True,python,4,270,What does Python print for print(sum(i % 10 for i in range(60)))?,270,h4F
+P,False,math,4,643,What is 59 * 11 + 4?,653,h4P
+P,False,python,4,270,What does Python print for print(sum(i % 11 for i in range(59)))?,281,h4P
+P,True,math,4,604,What is 60 * 10 + 4?,604,h4P
+P,True,python,4,270,What does Python print for print(sum(i % 10 for i in range(60)))?,270,h4P
+A,False,math,5,893,What is 66 * 13 + 5?,863,h5A
+A,False,python,5,210,What does Python print for print(sum(i % 13 for i in range(66)))?,390,h5A
+A,True,math,5,809,What is 67 * 12 + 5?,809,h5A
+A,False,python,5,204,What does Python print for print(sum(i % 12 for i in range(67)))?,351,h5A
+F,False,math,5,893,What is 66 * 13 + 5?,863,h5F
+F,False,python,5,210,What does Python print for print(sum(i % 13 for i in range(66)))?,390,h5F
+F,True,math,5,809,What is 67 * 12 + 5?,809,h5F
+F,False,python,5,204,What does Python print for print(sum(i % 12 for i in range(67)))?,351,h5F
+P,False,math,5,893,What is 66 * 13 + 5?,863,h5P
+P,False,python,5,210,What does Python print for print(sum(i % 13 for i in range(66)))?,390,h5P
+P,True,math,5,809,What is 67 * 12 + 5?,809,h5P
+P,False,python,5,204,What does Python print for print(sum(i % 12 for i in range(67)))?,351,h5P
+A,True,math,6,1101,What is 73 * 15 + 6?,1101,h6A
+A,False,python,6,266,What does Python print for print(sum(i % 15 for i in range(73)))?,498,h6A
+A,False,math,6,104 + 6 = 110,What is 74 * 14 + 6?,1042,h6A
+A,False,python,6,252,What does Python print for print(sum(i % 14 for i in range(74)))?,461,h6A
+F,True,math,6,1101,What is 73 * 15 + 6?,1101,h6F
+F,False,python,6,266,What does Python print for print(sum(i % 15 for i in range(73)))?,498,h6F
+F,False,math,6,104 + 6 = 110,What is 74 * 14 + 6?,1042,h6F
+F,False,python,6,252,What does Python print for print(sum(i % 14 for i in range(74)))?,461,h6F
+P,True,math,6,1101,What is 73 * 15 + 6?,1101,h6P
+P,False,python,6,266,What does Python print for print(sum(i % 15 for i in range(73)))?,498,h6P
+P,False,math,6,104 + 6 = 110,What is 74 * 14 + 6?,1042,h6P
+P,False,python,6,252,What does Python print for print(sum(i % 14 for i in range(74)))?,461,h6P

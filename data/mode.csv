@@ -1,0 +1,20 @@
+tag,compile_mode,graph,init_peak_mib,model,ends,jit,marks
+diagA,3,FULL_AND_PIECEWISE,15727.81640625,TransformersForCausalLM,[8192],0,0
+diagF,3,FULL_AND_PIECEWISE,15727.81640625,TransformersForCausalLM,"[4, 8192]",5,56
+diagP,3,FULL_AND_PIECEWISE,15727.81640625,TransformersForCausalLM,[8192],0,0
+e1A,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e1F,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e2A,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e2F,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e3A,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e3F,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e4A,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e4F,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e5A,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+e5F,0,NONE,15784.534667969,TransformersForCausalLM,[8192],0,0
+mirrorF,3,FULL_AND_PIECEWISE,15727.816894531,TransformersForCausalLM,"[4, 8192]",5,56
+nogA,3,NONE,15727.815917969,TransformersForCausalLM,[8192],0,0
+nogF,3,NONE,15727.815917969,TransformersForCausalLM,[8192],0,0
+probeF,3,FULL_AND_PIECEWISE,15727.816894531,TransformersForCausalLM,"[4, 8192]",5,56
+tinyA,3,FULL_AND_PIECEWISE,1399.310546875,Qwen3ForCausalLM,[8192],0,0
+tinyF,3,FULL_AND_PIECEWISE,1399.310546875,Qwen3ForCausalLM,[8192],0,0

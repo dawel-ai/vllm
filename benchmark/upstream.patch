@@ -1,0 +1,116 @@
+--- a/vllm/compilation/backends.py
++++ b/vllm/compilation/backends.py
+@@ -59,6 +59,39 @@
+ logger = init_logger(__name__)
+ 
+ 
++def _specialize_skinny_gemm(graph: fx.GraphModule, lower: int) -> fx.GraphModule:
++    """Restore linear outside the small MLP range. Keep the shared FX graph intact."""
++    op = getattr(torch.ops.vllm, "cuda_skinny_unquantized_gemm", None)
++    if op is None or lower <= 1:
++        return graph
++
++    from vllm.model_executor.kernels.linear.cute_dsl.skinny_gemm_plans import (
++        SM90_DECODE_MLP_PLANS,
++    )
++
++    replace = set()
++    for node in graph.graph.nodes:
++        if node.op != "call_function" or node.target not in (op, op.default):
++            continue
++        weight = node.args[1]
++        if not isinstance(weight, fx.Node):
++            continue
++        value = weight.meta.get("example_value")
++        if value is None or not all(type(d) is int for d in value.shape):
++            continue
++        plan = SM90_DECODE_MLP_PLANS.get(tuple(value.shape))
++        if plan and lower > max(plan):
++            replace.add(node.name)
++
++    if not replace:
++        return graph
++    specialized = deepcopy(graph.graph)
++    for node in specialized.nodes:
++        if node.name in replace:
++            node.target = torch.nn.functional.linear
++    return fx.GraphModule(graph, specialized)
++
++
+ def make_compiler(
+     compilation_config: CompilationConfig, *, use_aot_compile: bool
+ ) -> CompilerInterface:
+@@ -260,6 +293,9 @@
+ 
+         compiled_graph = None
+         handle = None
++
++        if not is_encoder:
++            graph = _specialize_skinny_gemm(graph, compile_range.start)
+ 
+         # try to load from the cache
+         compiled_graph = self.load(graph, example_inputs, graph_index, compile_range)
+--- a/vllm/model_executor/kernels/linear/cute_dsl/skinny_gemm_plans.py
++++ b/vllm/model_executor/kernels/linear/cute_dsl/skinny_gemm_plans.py
+@@ -526,8 +526,22 @@
+     },
+ }
+ 
++SM90_DECODE_MLP_PLANS: dict[tuple[int, int], SkinnyGemmPlan] = {
++    # SM90, BF16 MLP down and fused gate/up (TP1).
++    (3584, 18944): {
++        1: SkinnyGemmConfig(1, 128, 2, k_unroll=4, vector_width=4),
++        2: SkinnyGemmConfig(2, 64, 1, k_unroll=4),
++        4: SkinnyGemmConfig(4, 64, 4, k_unroll=2),
++    },
++    (37888, 3584): {
++        1: SkinnyGemmConfig(1, 128, 1, vector_width=4, static_k=3584),
++        2: SkinnyGemmConfig(2, 128, 1, vector_width=4, static_k=3584),
++    },
++}
++
+ # H200, measured on Muse Glimmer 30B TP=1 local shapes.
+ SM90_SKINNY_GEMM_PLANS: dict[tuple[int, int], SkinnyGemmPlan] = {
++    **SM90_DECODE_MLP_PLANS,
+     # Muse-Glimmer-30B Fused QKV projection.
+     (4608, 6656): {
+         1: SkinnyGemmConfig(1, 64, 1, k_unroll=2, vector_width=4, static_k=6656),
+--- a/vllm/model_executor/layers/utils.py
++++ b/vllm/model_executor/layers/utils.py
+@@ -683,6 +683,7 @@
+ def maybe_use_skinny_gemm(layer: torch.nn.Module) -> None:
+     """Mark `layer` for the skinny GEMM if its weight shape has a plan."""
+     from vllm.model_executor.kernels.linear.cute_dsl.skinny_gemm_plans import (
++        SM90_DECODE_MLP_PLANS,
+         get_skinny_gemm_plan,
+     )
+ 
+@@ -694,8 +695,26 @@
+         not envs.VLLM_BATCH_INVARIANT
+         and weight.dtype == torch.bfloat16
+         and getattr(layer, "bias", None) is None
+-        and get_skinny_gemm_plan(*weight.shape) is not None
+-    ):
++        and (plan := get_skinny_gemm_plan(*weight.shape)) is not None
++    ):
++        # These MLP plans target full decode graph replay. Avoid marking
++        # eager-only layers, even on token counts that would fall through.
++        if SM90_DECODE_MLP_PLANS.get(tuple(weight.shape)) is plan:
++            from vllm.config import get_current_vllm_config_or_none
++
++            cfg = get_current_vllm_config_or_none()
++            if cfg is not None:
++                mode = cfg.compilation_config.cudagraph_mode
++                if mode is None or not mode.has_full_cudagraphs():
++                    return
++                # Keep prefill on the native linear path. Split the token
++                # domain just once, independently of the number of MLPs.
++                ends = cfg.compilation_config.compile_ranges_endpoints
++                cutoff = max(max(p) for p in SM90_DECODE_MLP_PLANS.values())
++                if ends and max(ends) > cutoff and cutoff not in ends:
++                    cfg.compilation_config.compile_ranges_endpoints = sorted(
++                        [*ends, cutoff]
++                    )
+         layer.use_skinny_gemm = True
+ 
+ 
